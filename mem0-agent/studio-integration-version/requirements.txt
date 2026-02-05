@@ -80,7 +80,7 @@ postgrest==0.19.3
 posthog==3.18.1
 prompt_toolkit==3.0.50
 propcache==0.3.0
-protobuf==5.29.3
+protobuf==5.29.6
 psycopg2-binary==2.9.10
 pyarrow==19.0.1
 pyasn1==0.6.1
